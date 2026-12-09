@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About me, as an interactive terminal." />
+    <meta name="theme-color" content="#fbfaf7" />
+    <title>WebDev · About</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/pages/about.js"></script>
+  </head>
+  <body>
+    <!-- include:partials/header.html -->
+
+    <main id="main">
+      <section class="page-hero">
+        <p class="eyebrow">About</p>
+        <h1>About me</h1>
+        <p>
+          Prefer the command line? Type <code>help</code> below. Arrow keys recall earlier commands
+          and Tab completes them.
+        </p>
+      </section>
+
+      <section aria-labelledby="terminal-heading">
+        <h2 id="terminal-heading" class="visually-hidden">Interactive terminal</h2>
+        <div class="terminal">
+          <div class="terminal-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <p>guest@webdev: ~</p>
+          </div>
+          <div class="terminal-body" id="terminal-output" role="log" aria-live="polite"></div>
+          <form class="terminal-input" id="terminal-form">
+            <label for="terminal-cmd" class="prompt">guest@webdev:~$</label>
+            <input id="terminal-cmd" autocomplete="off" autocapitalize="off" spellcheck="false" />
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- include:partials/footer.html -->
+  </body>
+</html>

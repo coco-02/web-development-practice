@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A web development practice site built with HTML, CSS and JavaScript."
+    />
+    <meta name="theme-color" content="#fbfaf7" />
+    <title>WebDev · Home</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/pages/home.js"></script>
+  </head>
+  <body>
+    <!-- include:partials/header.html -->
+
+    <main id="main">
+      <section class="hero">
+        <canvas class="hero-canvas" aria-hidden="true"></canvas>
+        <p class="eyebrow">HNC Software Development</p>
+        <h1>
+          Building the web,<br />
+          <span class="visually-hidden">one line at a time.</span>
+          <span
+            class="scramble-text"
+            aria-hidden="true"
+            data-phrases='["one line at a time.", "one bug at a time.", "one commit at a time.", "one coffee at a time."]'
+            >one line at a time.</span
+          >
+        </h1>
+        <p>Learn and practise web development with hands-on projects.</p>
+        <div class="hero-actions">
+          <a class="btn" href="/projects.html">See projects</a>
+          <a class="btn btn-ghost" href="/contact.html">Get in touch</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Explore</h2>
+        <div class="card-grid">
+          <a class="card reveal tilt card-link" href="/projects.html">
+            <h3>Projects →</h3>
+            <p>Search and filter everything I've built.</p>
+          </a>
+          <a class="card reveal tilt card-link" href="/about.html">
+            <h3>About →</h3>
+            <p>A terminal you can actually type into.</p>
+          </a>
+          <a class="card reveal tilt card-link" href="/contact.html">
+            <h3>Contact →</h3>
+            <p>Send a message and get a celebration.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- include:partials/footer.html -->
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Projects built while learning web and software development." />
+    <meta name="theme-color" content="#fbfaf7" />
+    <title>WebDev · Projects</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/pages/projects.js"></script>
+  </head>
+  <body>
+    <!-- include:partials/header.html -->
+
+    <main id="main">
+      <section class="page-hero">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Projects</h1>
+        <p>Things I've built while learning. Search, filter, or press <kbd>Ctrl</kbd><kbd>K</kbd>.</p>
+      </section>
+
+      <section aria-labelledby="all-projects">
+        <h2 id="all-projects" class="visually-hidden">All projects</h2>
+        <div class="toolbar">
+          <label for="project-search" class="visually-hidden">Search projects</label>
+          <input id="project-search" class="search" type="search" placeholder="Search projects or tech…" />
+          <div class="filter-bar" role="group" aria-label="Filter by category">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="chip" type="button" data-filter="python" aria-pressed="false">Python</button>
+            <button class="chip" type="button" data-filter="java" aria-pressed="false">Java</button>
+          </div>
+          <p id="project-count" class="result-count" aria-live="polite"></p>
+        </div>
+        <ul id="project-grid" class="card-grid"></ul>
+      </section>
+    </main>
+
+    <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+      <div class="modal-inner">
+        <button class="modal-close" type="button" data-close aria-label="Close">✕</button>
+        <span class="tag"></span>
+        <h2 id="modal-title"></h2>
+        <p class="modal-details"></p>
+        <ul class="tech"></ul>
+      </div>
+    </dialog>
+
+    <!-- include:partials/footer.html -->
+  </body>
+</html>
